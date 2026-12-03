@@ -648,6 +648,60 @@ li {
     margin-top: auto;
 }
 
+/* Tarjetas agrupadas: labs, prácticas y trabajos académicos en cuadrícula compacta */
+.grouped-cards {
+    gap: 0.8rem;
+}
+
+.grouped-cards .project-card {
+    padding: 0.8rem;
+    opacity: 0.95;
+    transition: opacity var(--transition);
+}
+
+.grouped-cards .project-card:hover {
+    border-color: var(--border);
+    box-shadow: var(--shadow-sm);
+    opacity: 1;
+}
+
+.grouped-cards .project-media {
+    min-height: 78px;
+    padding: 0.35rem;
+}
+
+.grouped-cards .project-media img {
+    max-height: 64px;
+}
+
+.grouped-cards .card-title {
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+}
+
+.grouped-cards .card-description {
+    font-size: 0.78rem;
+    margin-bottom: 0.55rem;
+}
+
+.grouped-cards .tech-stack {
+    margin: 0.5rem 0;
+}
+
+.grouped-cards .tech-tag {
+    padding: 0.2rem 0.55rem;
+    font-size: 0.68rem;
+}
+
+.grouped-cards .card-links {
+    margin-top: 0.5rem;
+}
+
+.grouped-cards .card-link {
+    padding: 0.35rem 0.85rem;
+    font-size: 0.78rem;
+}
+
 .section p.text-justify {
     text-align: justify;
 }

@@ -32,12 +32,13 @@ Es más que un portafolio: es el registro tangible de lo que aprendí no solo so
 
 | Sección | Contenido |
 | --- | --- |
-| **Inicio** | Presentación con nombre, oración de empleabilidad, datos de contacto y enlaces a GitHub, LinkedIn y otras redes. |
-| **Acerca de mí** | Quién soy, qué busco, mi pasión por el desarrollo y mi historia/crecimiento como desarrollador. |
+| **Inicio** | Presentación con nombre y badge de empleabilidad, enlaces a GitHub, LinkedIn y otras redes. |
+| **Acerca de mí** | Quién soy, mi pasión por el desarrollo y mi camino como desarrollador. |
 | **CV** | CV completo incrustado desde Google Docs, con opción de descarga en PDF. |
-| **Portafolio** | Proyectos personales y colaborativos con descripción, desafíos, soluciones y tecnologías. |
-| **Primeros pasos** | Mi historia antes y durante el bootcamp y mis primeros repositorios. |
-| **Mis avances** | Repositorios recientes, construidos de forma individual y en equipo. |
+| **Portafolio** | Introducción al portafolio y sus secciones de proyectos. |
+| **Primeros pasos** | Primeros repositorios del bootcamp: Taller Rappi Generation, Pokedex JS y Blog Gamer. |
+| **Mis avances** | Proyectos capstone y trabajos grupales: Giftcraft Frontend, Hackaton #1 y Laboratorio NPM. |
+| **Prácticas y laboratorios** | Labs, prácticas de lógica y trabajos académicos/grupales desarrollados durante el bootcamp. |
 | **Contacto** | Redes sociales y datos de contacto: Reddit, X/Twitter, LinkedIn, Bluesky, Mastodon y GitHub. |
 
 ---
