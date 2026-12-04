@@ -74,6 +74,7 @@ li {
 .section {
     padding: 70px 0 50px;
     position: relative;
+    
 }
 
 .section-alt {
@@ -288,6 +289,7 @@ li {
     gap: 1rem;
     margin-top: 2rem;
     align-items: stretch;
+    justify-content: center;
 }
 
 .project-card,
