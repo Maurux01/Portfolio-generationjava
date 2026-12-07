@@ -1,551 +1,329 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Portafolio de Mauro Infante (Maurux01), desarrollador Full Stack Java en formación. Proyectos, CV y contacto.">
-    <title>Portafolio Generation Colombia - Mauro Infante</title>
-    <link rel="stylesheet" href="/CSS/style.css">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A6B8A'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='34' font-weight='800' fill='%23F7E8C9'%3EM%3C/text%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Mauro Infante (Maurux01), desarrollador Full Stack Java en formación. Proyectos, CV y contacto.">
+  <title>Portafolio Generation Colombia - Mauro Infante</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234A6B8A'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' font-family='Segoe UI,Arial,sans-serif' font-size='34' font-weight='800' fill='%23F7E8C9'%3EM%3C/text%3E%3C/svg%3E">
 </head>
-
 <body>
-    <header id="header">
-        <nav id="nav-bar" class="nav-container">
-            <a href="#inicio" class="nav-logo">Portafolio Generation</a>
-            <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li><a href="#acerca-de-mi" class="nav-link">Acerca de mí</a></li>
-                <li><a href="#cv" class="nav-link">CV</a></li>
-                <li><a href="#portafolio" class="nav-link">Portafolio</a></li>
-                <li><a href="#primeros-pasos" class="nav-link">Primeros pasos</a></li>
-                <li><a href="#mis-avances" class="nav-link">Mis avances</a></li>
-                <li><a href="#practicas-y-laboratorios" class="nav-link">Prácticas y laboratorios</a></li>
-                <li><a href="#contacto" class="nav-link">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="inicio" class="hero">
-        <div class="hero-content">
-            <span class="hero-badge">Jr Fullstack Java Developer</span>
-            <h1>Mauro Infante // Maurux01</h1>
-            <p class="hero-employability">
-                Ingeniero industrial convertido en Full Stack &amp; Security Developer. Optimizo flujos de trabajo y
-                construyo software seguro, robusto y eficiente.
-            </p>
-
-            <div class="hero-actions">
-                <a href="#portafolio" class="btn btn-primary">Ver proyectos</a>
-                <a href="#contacto" class="btn btn-secondary">Contáctame</a>
-            </div>
-
-            <div class="hero-contact">
-                <a href="https://github.com/Maurux01" target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href="https://www.linkedin.com/in/maurofelipe-infante/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href="https://x.com/maurux01" target="_blank" rel="noopener noreferrer">X / Twitter</a>
-                <a href="https://bsky.app/profile/maurux01.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a>
-                <a href="https://mastodon.social/@Maurux_01" target="_blank" rel="noopener noreferrer">Mastodon</a>
-                <a href="https://www.reddit.com/user/maurux01/" target="_blank" rel="noopener noreferrer">Reddit</a>
-            </div>
-
-            <img id="profile-pic" src="https://avatars.githubusercontent.com/u/108948735?v=4" alt="Foto de perfil de Mauro Infante en GitHub">
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#acerca-de-mi">Portafolio Generation</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#acerca-de-mi">Acerca de mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cv">CV</a></li>
+            <li class="nav-item"><a class="nav-link" href="#primeros-pasos">Primeros pasos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#mis-avances">Mis avances</a></li>
+            <li class="nav-item"><a class="nav-link" href="#practicas-y-laboratorios">Prácticas y laboratorios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contáctame</a></li>
+          </ul>
         </div>
-    </main>
+      </div>
+    </nav>
+  </header>
 
-    <section id="acerca-de-mi" class="section">
-        <div class="container">
-            <h2 class="section-title">Acerca de mí</h2>
-            <p class="intro-text">
-                Soy Mauro Infante (Maurux01), ingeniero industrial convertido en desarrollador Full Stack y de
-                seguridad. Me apasiona resolver problemas reales mediante software y mejorar procesos.
-            </p>
-            <p class="text-justify">
-                Busco oportunidades como desarrollador junior Full Stack Java, prácticas profesionales o proyectos
-                colaborativos donde aportar mi experiencia en optimización de procesos y mi formación en
-                desarrollo de software.
-            </p>
-            <ul class="about-list">
-                <li>Pensamiento crítico y analítico: los errores como información. Cada bug me enseñó a cuestionar,
-                    analizar causas raíz y decidir con evidencia, no con suposiciones.</li>
-                <li>Metodología Scrum: sprints, dailies, retrospectivas y mejora continua para entregar valor en
-                    iteraciones y adaptarme al cambio.</li>
-                <li>Trabajo en equipo: un buen desarrollador escucha, aporta y construye con otros. La empatía y el
-                    respeto son herramientas tan importantes como el editor de código.</li>
-            </ul>
-            <p><i><b>"Como cualquiera que aprende algo nuevo, inicia desde el desconocimiento en búsqueda del conocimiento
-                que será cimiento de lo que se construirá en el futuro."</b></i></p>
-        </div>
-    </section>
-
-    <section id="cv" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Curriculum Vitae</h2>
-            <div class="cv-embed">
-                <div class="cv-frame-wrapper">
-                    <iframe src="https://docs.google.com/document/d/1cVE6EPq8iX3vpRei7mLTownw3iAII_4s/preview" title="CV de Mauro Infante" loading="lazy" allowfullscreen></iframe>
-                </div>
-                <p class="cv-link"><a href="https://docs.google.com/document/d/1cVE6EPq8iX3vpRei7mLTownw3iAII_4s/export?format=pdf" target="_blank" rel="noopener noreferrer">Descargar CV en PDF</a></p>
+  <section id="acerca-de-mi" class="py-5 bg-soft">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-md-4 text-center">
+          <div class="profile-flip mx-auto shadow-sm rounded-circle overflow-hidden" tabindex="0" aria-label="Foto de perfil (pasa el cursor para ver otra imagen)">
+            <div class="profile-flip-inner">
+              <div class="profile-flip-front">
+                <img src="https://avatars.githubusercontent.com/u/108948735?v=4" alt="Foto de perfil de Mauro Infante en GitHub" class="img-fluid border border-3 border-primary-subtle rounded-circle w-100 h-100 object-fit-cover">
+              </div>
+              <div class="profile-flip-back">
+                <img src="Assets/pic.png" alt="Foto alternativa de Mauro Infante" class="img-fluid border border-3 border-primary-subtle rounded-circle w-100 h-100 object-fit-cover">
+              </div>
             </div>
-            <p class="cv-note">Última actualización: noviembre de 2026.</p>
+          </div>
         </div>
-    </section>
-
-    <section id="portafolio" class="section">
-        <div class="container">
-            <h2 class="section-title">Portafolio</h2>
-            <p class="intro-text">
-                Proyectos que muestro a continuación, desde los primeros pasos del bootcamp hasta los trabajos más
-                recientes, todos con la tecnología usada.
-            </p>
+        <div class="col-12 col-md-8">
+          <p class="text-primary fw-semibold fs-4 mb-1">Jr Fullstack Java Developer</p>
+          <h1 class="fw-bold mb-3 text-dark">Mauro Infante // Maurux01</h1>
+          <p class="lead text-secondary">Ingeniero industrial convertido en Full Stack. Optimizo flujos de trabajo y construyo software seguro, robusto y eficiente.</p>
+          <p>Soy Mauro Infante (Maurux01), ingeniero industrial convertido en desarrollador Full Stack y de seguridad. Me apasiona resolver problemas reales mediante software y mejorar procesos.</p>
+          <p>Busco oportunidades como desarrollador junior Full Stack Java, prácticas profesionales o proyectos colaborativos donde aportar mi experiencia en optimización de procesos y mi formación en desarrollo de software.</p>
+          <ul class="mb-3">
+            <li><strong>Pensamiento crítico y analítico:</strong> los errores como información. Cada bug me enseñó a cuestionar, analizar causas raíz y decidir con evidencia, no con suposiciones.</li>
+            <li><strong>Metodología Scrum:</strong> sprints, dailies, retrospectivas y mejora continua para entregar valor en iteraciones y adaptarme al cambio.</li>
+            <li><strong>Trabajo en equipo:</strong> un buen desarrollador escucha, aporta y construye con otros. La empatía y el respeto son herramientas tan importantes como el editor de código.</li>
+          </ul>
+          <p class="fst-italic fw-semibold">"Como cualquiera que aprende algo nuevo, inicia desde el desconocimiento en búsqueda del conocimiento que será cimiento de lo que se construirá en el futuro."</p>
+          <div class="d-flex flex-wrap gap-2 mt-3 justify-content-center">
+            <a href="#mis-avances" class="btn btn-primary">Ver avances</a>
+            <a href="#contacto" class="btn btn-outline-primary">Contáctame</a>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section id="primeros-pasos" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Primeros pasos</h2>
-            <p class="text-justify">Primeros repositorios del bootcamp, donde plasmo lo que sé programar y cómo sé
-                trabajar, pensar y comunicarme.</p>
-            <div class="projects-container">
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://blogs.eltiempo.com/digital-jumper/wp-content/uploads/sites/483/2017/07/FOTO-WEB-RAPPI-810x410.png" alt="Vista previa de Taller Rappi Generation" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Taller Rappi Generation</h3>
-                        <p class="card-description">Solución del ejercicio Rappy para el bootcamp Generation (cohorte 15).</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/taller-rappi-generation-coh15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
+  <section id="cv" class="py-5 bg-soft border-top border-bottom">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 text-dark">Curriculum Vitae</h2>
+      <div class="card shadow-sm mx-auto">
+        <div class="card-body p-3 p-md-4">
+          <div class="ratio ratio-4x3">
+            <iframe src="https://docs.google.com/document/d/1cVE6EPq8iX3vpRei7mLTownw3iAII_4s/preview" title="CV de Mauro Infante" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <div class="text-center mt-3">
+            <a href="https://docs.google.com/document/d/1cVE6EPq8iX3vpRei7mLTownw3iAII_4s/export?format=pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Descargar CV en PDF</a>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-secondary mt-3 mb-0">Última actualización: noviembre de 2026.</p>
+    </div>
+  </section>
 
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtb8y_bFhQWPGcGkJbxNXZBZZaiYiMCP7E3TX3JBq9p3v9dROxwW1v0PD8&s=10" alt="Vista previa de Pokedex JS" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Pokedex JS</h3>
-                        <p class="card-description">Pokédex en terminal que consume la PokeAPI para mostrar información de Pokémon.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">API</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Pokedex-js-generation-" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://firstsiteguide.com/wp-content/uploads/2021/06/best-gaming-blogs.png" alt="Vista previa de Blog Gamer" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Blog Gamer</h3>
-                        <p class="card-description">Blog temático de videojuegos hecho en equipo.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/SebastianGarcia333/Blog_Gamer" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
+  <section id="primeros-pasos" class="py-5 bg-soft">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3 text-dark">Primeros pasos</h2>
+      <p class="text-secondary mx-auto mb-4">Primeros repositorios del bootcamp, donde plasmo lo que sé programar y cómo sé trabajar, pensar y comunicarme.</p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://blogs.eltiempo.com/digital-jumper/wp-content/uploads/sites/483/2017/07/FOTO-WEB-RAPPI-810x410.png" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de Taller Rappi Generation" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Taller Rappi Generation</h3>
+              <p class="card-text text-secondary">Solución del ejercicio Rappy para el bootcamp Generation (cohorte 15).</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-js me-1">JavaScript</span>
+              </div>
+              <a href="https://github.com/Maurux01/taller-rappi-generation-coh15" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
             </div>
+          </div>
         </div>
-    </section>
-
-    <section id="mis-avances" class="section">
-        <div class="container">
-            <h2 class="section-title">Mis avances</h2>
-            <p class="text-justify">Repositorios construidos de forma individual y en equipo, con proyectos capstone
-                y trabajos grupales del bootcamp.</p>
-            <div  class="projects-container">
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://github.com/AndresMauricioArangoG/Giftcraft-Front/blob/main/ASSETS/img/carrusel/fondo1-carrusel.png?raw=true" alt="Vista previa de Giftcraft Frontend" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Giftcraft Frontend</h3>
-                        <p class="card-description">Frontend de e-commerce para productos DIY (proyecto capstone).</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/AndresMauricioArangoG/Giftcraft-Front" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                            <a href="https://andresmauricioarangog.github.io/Giftcraft-Front/" class="card-link secondary" target="_blank" rel="noopener noreferrer">Ver demo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://github.com/user-attachments/assets/a9638640-9bfd-46a2-b43b-8f018ee5ae5a" alt="Vista previa del repositorio Hackaton 1 Grupo 2" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Hackaton #1 - Grupo 2</h3>
-                        <p class="card-description">Menú interactivo de platos japoneses con carrito y favoritos.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/hackaton-equipo2" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                            <a href="https://maurux01.github.io/hackaton-equipo2/" class="card-link secondary" target="_blank" rel="noopener noreferrer">Ver demo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="Logo de NPM - Laboratorio NPM" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio NPM</h3>
-                        <p class="card-description">Proyecto APOD que consume la API de la NASA usando NPM.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">NPM</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Ann-Lizarazo/LAB-_Using_NPM_End_of_module_Assessment" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtb8y_bFhQWPGcGkJbxNXZBZZaiYiMCP7E3TX3JBq9p3v9dROxwW1v0PD8&s=10" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de Pokedex JS" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Pokedex JS</h3>
+              <p class="card-text text-secondary">Pokédex en terminal que consume la PokeAPI para mostrar información de Pokémon.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-js me-1">JavaScript</span>
+                <span class="badge tech-api">API</span>
+              </div>
+              <a href="https://github.com/Maurux01/Pokedex-js-generation-" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
             </div>
+          </div>
         </div>
-    </section>
-
-    <section id="practicas-y-laboratorios" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Prácticas y laboratorios</h2>
-            <p class="text-justify">Labs, prácticas de lógica y trabajos en grupo/académicos desarrollados durante el
-                bootcamp.</p>
-            <div class="projects-container grouped-cards">
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://substackcdn.com/image/fetch/$s_!cGrJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F03ddd791-d08e-4cdd-9ed3-03691d6984a8_1400x708.png" alt="Vista previa de Test Git" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Test Git</h3>
-                        <p class="card-description">Práctica de comandos y flujo de trabajo con Git.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Git</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/test-git" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://vnntools.com/images/blog/common-git-workflows-thumbnail.webp" alt="Vista previa de Trabajo Git" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Trabajo Git</h3>
-                        <p class="card-description">Ejercicios de trabajo colaborativo con Git.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Git</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/trabajo-git" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://thumbs.dreamstime.com/b/ilustraci%C3%B3n-vectorial-de-una-m%C3%A1quina-atm-verde-aislada-sobre-un-fondo-blanco-retirada-efectivo-quinientos-d%C3%B3lares-miniterminal-264922080.jpg" alt="Vista previa de Mini Cajero" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Mini Cajero</h3>
-                        <p class="card-description">Simulación de un cajero automático.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/AndresMauricioArangoG/minicajeroGeneration" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://img.magnific.com/vector-gratis/programadores-que-utilizan-lenguaje-programacion-javascript-computadora-gente-pequena-lenguaje-javascript-motor-javascript-concepto-desarrollo-web-js-ilustracion-aislada-violeta-vibrante-brillante_335657-986.jpg?semt=ais_hybrid&w=740&q=80" alt="Vista previa de Ejercicios Calificables" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Ejercicios Calificables</h3>
-                        <p class="card-description">Ejercicios calificables del módulo (caso de negocio Café Origen).</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/EjerciciosCalificablesCh15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://substackcdn.com/image/fetch/$s_!ojoy!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed51e934-4d30-4ec1-b835-b38ee188a857_800x400.png" alt="Vista previa de Laboratorio Arrays" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Arrays</h3>
-                        <p class="card-description">Arreglos de objetos y funciones (caso Fogón Andino).</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_Arryas_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://miro.medium.com/1*DMKYwvhrzVuhQGQC2F-kkQ.jpeg" alt="Vista previa de Laboratorio Constructores" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Constructores</h3>
-                        <p class="card-description">Práctica de constructores en JavaScript.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/lab-constructoresjs-generationcol-coh15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://cms-assets.tutsplus.com/cdn-cgi/image/width=800/uploads/users/48/posts/29836/image/js-product-2.png" alt="Vista previa de Taller Herencias (Clases)" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Taller Herencias (Clases)</h3>
-                        <p class="card-description">Modelado de negocios con clases y herencia en JavaScript.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_ClasesJS_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://thumbs.dreamstime.com/b/web-que-practica-surf-en-el-ordenador-port%C3%A1til-114330990.jpg" alt="Vista previa de Laboratorio Web JS" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Web JS</h3>
-                        <p class="card-description">Taller web para el Vivero Guadua (HTML, CSS y JavaScript).</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_WebJS_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/5h8byogi4mzsiuxxe7jw.png" alt="Vista previa de Laboratorio CSS Box Model" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio CSS Box Model</h3>
-                        <p class="card-description">Template de tarjeta de identificación aplicando box model en CSS.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">CSS</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/LaboratorioBOX-MODEL" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQGJuac85UBHZLgP8sMxqgiw03Tuk7qfr3vGgRb_HO9g&s=10" alt="Vista previa de Lógica de Programación #1" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Lógica de Programación #1</h3>
-                        <p class="card-description">Comparación y ordenamiento de números ingresados por el usuario.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/logica-programacion-1" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://img.magnific.com/vector-gratis/composicion-isometrica-desarrollo-programacion-imagen-chip-silicio-caracter-humano-codigo-pantallas-ilustracion-vectorial_1284-66482.jpg?semt=ais_hybrid&w=740&q=80" alt="Vista previa de Lógica de Programación #2" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Lógica de Programación #2</h3>
-                        <p class="card-description">Conversión de temperatura de Celsius a Fahrenheit y Kelvin.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/logica-programacion-2" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="Logo de HTML5 - Group Lab Blog" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Group Lab (Blog)</h3>
-                        <p class="card-description">Proyecto grupal de blog.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/vbucurumalambo-glitch/Blog-" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://wpdean.com/wp-content/uploads/2024/05/what-is-bootstrap.jpg" alt="Vista previa de Group Lab Bootstrap" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Group Lab Bootstrap</h3>
-                        <p class="card-description">Proyecto grupal con Bootstrap.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Bootstrap</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Blog-bootstrap" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://www.freecodecamp.org/news/content/images/2021/09/Document.jpg" alt="Vista previa de Laboratorio DOM" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio DOM</h3>
-                        <p class="card-description">Manipulación del DOM con JavaScript.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">DOM</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/JhonatanReyes276/Lab-DOM" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://www.javascripttutorial.net/wp-content/uploads/2020/02/JavaScript-event-bubbling.png" alt="Vista previa de Laboratorio Eventos JS" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Eventos JS</h3>
-                        <p class="card-description">Tablero de turnos manejando eventos en JavaScript.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_EventosJS_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://d2nzy1qhita6w.cloudfront.net/media/magefan_blog/everything-you-need-to-know-about-the-bootstrap-framework.png" alt="Vista previa de Laboratorio Bootstrap" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Bootstrap</h3>
-                        <p class="card-description">Sitio responsive para Sabores de la Plaza con Bootstrap 5.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Bootstrap</span>
-                            <span class="tech-tag">CSS</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_Bootstrap_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-media">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl7VbxXgqRM_UM-vmg6aEtHxIrbd29KNqfY9eqU0d9QYmhTwmDNfvL6UnR&s=10" alt="Vista previa de Laboratorio Testing JS" loading="lazy">
-                    </div>
-                    <div class="card-content">
-                        <h3 class="card-title">Laboratorio Testing JS</h3>
-                        <p class="card-description">Pruebas para el Parqueadero La Esquina en JavaScript.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">Testing</span>
-                        </div>
-                        <div class="card-links">
-                            <a href="https://github.com/Maurux01/Lab_TestingJS_CH15" class="card-link primary" target="_blank" rel="noopener noreferrer">Ver repo</a>
-                        </div>
-                    </div>
-                </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://firstsiteguide.com/wp-content/uploads/2021/06/best-gaming-blogs.png" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de Blog Gamer" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Blog Gamer</h3>
+              <p class="card-text text-secondary">Blog temático de videojuegos hecho en equipo.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-html me-1">HTML</span>
+                <span class="badge tech-css me-1">CSS</span>
+                <span class="badge tech-js">JavaScript</span>
+              </div>
+              <a href="https://github.com/SebastianGarcia333/Blog_Gamer" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
             </div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <footer id="contacto" class="footer">
-        <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <div class="footer-grid">
-                <div class="footer-column">
-                    <h4>Mauro Infante // Maurux01</h4>
-                    <p>Ingeniero Industrial - Jr Full Stack Java Developer</p>
-                    <p>Disponible para oportunidades junior Full Stack Java, prácticas y colaboración.</p>
-                </div>
-
-                <div class="footer-column">
-                    <h4>Puedes seguirme en mis redes sociales</h4>
-                    <ul class="social-links">
-                        <li><a href="https://www.reddit.com/user/maurux01/" target="_blank" rel="noopener noreferrer">Reddit</a></li>
-                        <li><a href="https://x.com/maurux01" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
-                        <li><a href="https://www.linkedin.com/in/maurofelipe-infante/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                        <li><a href="https://bsky.app/profile/maurux01.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></li>
-                        <li><a href="https://mastodon.social/@Maurux_01" target="_blank" rel="noopener noreferrer">Mastodon</a></li>
-                        <li><a href="https://github.com/Maurux01" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                    </ul>
-                </div>
+  <section id="mis-avances" class="py-5 bg-soft border-top border-bottom">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3 text-dark">Mis avances</h2>
+      <p class="text-secondary mx-auto mb-4">Proyectos construidos de forma individual y en equipo, con trabajos destacados del bootcamp y desarrollo backend.</p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" class="card-img-top object-fit-cover" alt="Equipo colaborando en un hackathon" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Hackathon 2</h3>
+              <p class="card-text text-secondary">Proyecto desarrollado en equipo durante la Hackathon 2, aplicando trabajo colaborativo, lógica y desarrollo web bajo presión.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-html me-1">HTML</span>
+                <span class="badge tech-css me-1">CSS</span>
+                <span class="badge tech-js">JavaScript</span>
+              </div>
+              <a href="https://github.com/Maurux01" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver perfil</a>
             </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2026 <a href="https://github.com/Maurux01">Mauro Infante // Maurux01</a>. Todos los derechos
-                    reservados.</p>
-                <p>Última actualización: noviembre de 2026.</p>
-            </div>
+          </div>
         </div>
-    </footer>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" class="card-img-top object-fit-cover" alt="Código en laptop representando proyectos Java y Spring Boot" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Proyectos Java &amp; Spring Boot</h3>
+              <p class="card-text text-secondary">Desarrollo de aplicaciones backend con Java y Spring Boot, aplicando buenas prácticas, POO y estructura de APIs.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-java me-1">Java</span>
+                <span class="badge tech-spring">Spring Boot</span>
+              </div>
+              <a href="https://github.com/Maurux01" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver perfil</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80" class="card-img-top object-fit-cover" alt="Repositorio de código representando backend en GitHub" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">Backend de GitHub</h3>
+              <p class="card-text text-secondary">Repositorios backend con lógica de negocio, estructura de servicios y manejo de datos versionados en GitHub.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-github me-1">GitHub</span>
+                <span class="badge tech-java me-1">Java</span>
+                <span class="badge tech-backend">Backend</span>
+              </div>
+              <a href="https://github.com/Maurux01?tab=repositories" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repos</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80" class="card-img-top object-fit-cover" alt="Tablero de tareas representando el proyecto TaskFlow" loading="lazy" height="180">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h5 card-title fw-bold">TaskFlow</h3>
+              <p class="card-text text-secondary">Proyecto de gestión de tareas enfocado en organizar flujos de trabajo, con enfoque en funcionalidad y experiencia de uso.</p>
+              <div class="mb-3 text-center">
+                <span class="badge tech-js me-1">JavaScript</span>
+                <span class="badge tech-proyecto">Proyecto</span>
+              </div>
+              <a href="https://github.com/Maurux01" class="btn btn-primary mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver perfil</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js" defer></script>
+  <section id="practicas-y-laboratorios" class="py-5 bg-soft">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3 text-dark">Prácticas y laboratorios</h2>
+      <p class="text-secondary mx-auto mb-4">Selección de un ejercicio representativo por tema, desarrollado durante el bootcamp.</p>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://substackcdn.com/image/fetch/$s_!cGrJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F03ddd791-d08e-4cdd-9ed3-03691d6984a8_1400x708.png" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de práctica de Git" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">Git: Control de versiones</h3>
+              <p class="card-text text-secondary small">Práctica de comandos y flujo de trabajo con Git.</p>
+              <div class="mb-3 text-center"><span class="badge tech-git">Git</span></div>
+              <a href="https://github.com/Maurux01/test-git" class="btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQGJuac85UBHZLgP8sMxqgiw03Tuk7qfr3vGgRb_HO9g&s=10" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de lógica de programación" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">JavaScript: Lógica de programación</h3>
+              <p class="card-text text-secondary small">Comparación y ordenamiento de números ingresados por el usuario.</p>
+              <div class="mb-3 text-center"><span class="badge tech-js">JavaScript</span></div>
+              <a href="https://github.com/Maurux01/logica-programacion-1" class="card-link btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://www.freecodecamp.org/news/content/images/2021/09/Document.jpg" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de manipulación del DOM" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">JavaScript: Manipulación del DOM</h3>
+              <p class="card-text text-secondary small">Ejercicios prácticos de manipulación del DOM con JavaScript.</p>
+              <div class="mb-3 text-center"><span class="badge tech-js me-1">JavaScript</span><span class="badge tech-dom">DOM</span></div>
+              <a href="https://github.com/JhonatanReyes276/Lab-DOM" class="btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://dev-to-uploads.s3.amazonaws.com/uploads/articles/5h8byogi4mzsiuxxe7jw.png" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de CSS Box Model" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">CSS: Box Model</h3>
+              <p class="card-text text-secondary small">Template de tarjeta de identificación aplicando el modelo de caja en CSS.</p>
+              <div class="mb-3 text-center"><span class="badge tech-css">CSS</span></div>
+              <a href="https://github.com/Maurux01/LaboratorioBOX-MODEL" class="btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://wpdean.com/wp-content/uploads/2024/05/what-is-bootstrap.jpg" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de laboratorio Bootstrap" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">Bootstrap: Diseño responsive</h3>
+              <p class="card-text text-secondary small">Sitio responsive para Sabores de la Plaza construido con Bootstrap 5.</p>
+              <div class="mb-3 text-center"><span class="badge tech-bootstrap me-1">Bootstrap</span><span class="badge tech-css">CSS</span></div>
+              <a href="https://github.com/Maurux01/Lab_Bootstrap_CH15" class="btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm border-0 bg-arena">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl7VbxXgqRM_UM-vmg6aEtHxIrbd29KNqfY9eqU0d9QYmhTwmDNfvL6UnR&s=10" class="card-img-top p-3 bg-arena object-fit-contain" alt="Vista previa de testing en JavaScript" loading="lazy" height="170">
+            <div class="card-body d-flex flex-column text-start">
+              <h3 class="h6 card-title fw-bold">JavaScript: Testing</h3>
+              <p class="card-text text-secondary small">Pruebas para el Parqueadero La Esquina en JavaScript.</p>
+              <div class="mb-3 text-center"><span class="badge tech-js me-1">JavaScript</span><span class="badge tech-testing">Testing</span></div>
+              <a href="https://github.com/Maurux01/Lab_TestingJS_CH15" class="btn btn-primary btn-sm mt-auto align-self-center px-4" target="_blank" rel="noopener noreferrer">Ver repo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto" class="py-5 bg-dark text-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4 text-black">Contáctame</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-5">
+          <div class="p-3">
+            <h3 class="h5 fw-bold">Mauro Infante // Maurux01</h3>
+            <p class="mb-2">Ingeniero Industrial - Jr Full Stack Java Developer</p>
+            <p class="mb-0 text-light-emphasis">Disponible para oportunidades junior Full Stack Java, prácticas y colaboración.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-5">
+          <div class="p-3">
+            <h3 class="h5 fw-bold">Puedes seguirme en mis redes sociales</h3>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <a href="https://github.com/Maurux01" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">GitHub</a>
+              <a href="https://www.linkedin.com/in/maurofelipe-infante/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">LinkedIn</a>
+              <a href="https://x.com/maurux01" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">X / Twitter</a>
+              <a href="https://bsky.app/profile/maurux01.bsky.social" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Bluesky</a>
+              <a href="https://mastodon.social/@Maurux_01" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Mastodon</a>
+              <a href="https://www.reddit.com/user/maurux01/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Reddit</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center small text-light-emphasis">
+        <p class="mb-1">&copy; 2026 <a href="https://github.com/Maurux01" class="link-light">Mauro Infante // Maurux01</a>. Todos los derechos reservados.</p>
+        <p class="mb-0">Última actualización: noviembre de 2026.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="JS/script.js" defer></script>
 </body>
-
 </html>
+
+
+
+
+
+
+
