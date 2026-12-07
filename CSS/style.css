@@ -1,25 +1,25 @@
-/* Paleta: Azul acero + Albaricoque (complementaria, semi-pastel) */
+/* Paleta: Azul acero + Albaricoque (complementaria, semi-pastel, contraste reforzado) */
 :root {
-  --bs-primary: #3F6F95;
-  --bs-primary-rgb: 63, 111, 149;
-  --bs-secondary: #6B7280;
-  --bs-secondary-rgb: 107, 114, 128;
-  --bs-dark: #2F4858;
-  --bs-dark-rgb: 47, 72, 88;
+  --bs-primary: #C96532;
+  --bs-primary-rgb: 201, 101, 50;
+  --bs-secondary: #4F5F6B;
+  --bs-secondary-rgb: 79, 95, 107;
+  --bs-dark: #243B4A;
+  --bs-dark-rgb: 36, 59, 74;
   --bs-light: #F8F4EF;
   --bs-light-rgb: 248, 244, 239;
-  --bs-body-bg: #DCE8F2;
-  --bs-body-color: #2F3A42;
-  --bs-emphasis-color: #2F3A42;
-  --bs-secondary-color: #6B7280;
-  --bs-tertiary-bg: #DCE8F2;
-  --bs-border-color: #D8DDE2;
-  --bs-link-color: #3F6F95;
-  --bs-link-hover-color: #2F4858;
-  --accent: #E79A6D;
-  --accent-strong: #D98556;
-  --primary-soft: #DCE8F2;
-  --arena: #F5ECD9;
+  --bs-body-bg: #EEF5FA;
+  --bs-body-color: #1F2D36;
+  --bs-emphasis-color: #1F2D36;
+  --bs-secondary-color: #445766;
+  --bs-tertiary-bg: #E8F1F7;
+  --bs-border-color: #C8D6E2;
+  --bs-link-color: #2E5F86;
+  --bs-link-hover-color: #1F4461;
+  --accent: #C96532;
+  --accent-strong: #B45424;
+  --primary-soft: #E8F1F7;
+  --arena: #F7F0E3;
 }
 
 body {
@@ -35,82 +35,82 @@ section {
 /* Buttons */
 .btn-primary {
   --bs-btn-color: #fff;
-  --bs-btn-bg: #3F6F95;
-  --bs-btn-border-color: #3F6F95;
+  --bs-btn-bg: #C96532;
+  --bs-btn-border-color: #C96532;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #2F4858;
-  --bs-btn-hover-border-color: #2F4858;
+  --bs-btn-hover-bg: #A94E1E;
+  --bs-btn-hover-border-color: #A94E1E;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #2F4858;
-  --bs-btn-active-border-color: #2F4858;
-  --bs-btn-disabled-bg: #3F6F95;
-  --bs-btn-disabled-border-color: #3F6F95;
+  --bs-btn-active-bg: #8F4118;
+  --bs-btn-active-border-color: #8F4118;
+  --bs-btn-disabled-bg: #C96532;
+  --bs-btn-disabled-border-color: #C96532;
 }
 .btn-outline-primary {
-  --bs-btn-color: #3F6F95;
-  --bs-btn-border-color: #3F6F95;
+  --bs-btn-color: #B45424;
+  --bs-btn-border-color: #C96532;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #3F6F95;
-  --bs-btn-hover-border-color: #3F6F95;
+  --bs-btn-hover-bg: #B45424;
+  --bs-btn-hover-border-color: #B45424;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #2F4858;
-  --bs-btn-active-border-color: #2F4858;
+  --bs-btn-active-bg: #8F4118;
+  --bs-btn-active-border-color: #8F4118;
 }
 .btn-outline-secondary {
-  --bs-btn-color: #2F4858;
+  --bs-btn-color: #1F2D36;
   --bs-btn-border-color: #6B7280;
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #6B7280;
   --bs-btn-hover-border-color: #6B7280;
 }
 .btn-outline-light {
-  --bs-btn-hover-color: #2F4858;
+  --bs-btn-hover-color: #1F2D36;
 }
 
 /* Navbar / dark surfaces */
 .bg-dark {
-  background-color: #2F4858 !important;
+  background-color: #243B4A !important;
 }
 .navbar-dark .navbar-nav .nav-link {
   color: rgba(248, 244, 239, 0.85);
 }
 .navbar-dark .navbar-nav .nav-link:hover,
 .navbar-dark .navbar-nav .nav-link:focus {
-  color: #E79A6D;
+  color: #F0B083;
 }
 .navbar-dark .navbar-brand {
   color: #F8F4EF;
 }
 .navbar-dark .navbar-brand:hover {
-  color: #E79A6D;
+  color: #F0B083;
 }
 
 /* Links & text helpers */
 .text-primary {
-  color: #3F6F95 !important;
+  color: #B45424 !important;
 }
 .text-secondary {
-  color: #5F6F7A !important;
+  color: #445766 !important;
 }
 .text-dark {
-  color: #2F4858 !important;
+  color: #1F2D36 !important;
 }
 .text-muted {
-  color: #5F6F7A !important;
+  color: #445766 !important;
 }
 .link-light:hover {
-  color: #E79A6D !important;
+  color: #F0B083 !important;
 }
 
 /* Sections & surfaces */
 .bg-soft {
-  background-color: #DCE8F2 !important;
+  background-color: #E8F1F7 !important;
 }
 .section-accent {
-  background-color: #DCE8F2;
+  background-color: #E8F1F7;
 }
 .bg-arena {
-  background-color: #F5ECD9 !important;
+  background-color: #F7F0E3 !important;
 }
 .border-primary-subtle {
   border-color: #A9C3D8 !important;
@@ -124,19 +124,19 @@ section {
   border-color: #D8DDE2;
 }
 .card-title {
-  color: #2F4858;
+  color: #1F2D36;
 }
 .card .card-text {
-  color: #5F6F7A;
+  color: #445766;
 }
 
 /* Badges */
 .text-bg-primary {
-  background-color: #3F6F95 !important;
+  background-color: #B45424 !important;
   color: #fff !important;
 }
 .text-bg-dark {
-  background-color: #2F4858 !important;
+  background-color: #243B4A !important;
   color: #F8F4EF !important;
 }
 .text-bg-secondary {
@@ -144,12 +144,12 @@ section {
   color: #fff !important;
 }
 .badge-accent {
-  background-color: #E79A6D;
+  background-color: #F0B083;
   color: #2F3A42;
 }
 .badge-soft {
-  background-color: #DCE8F2;
-  color: #2F4858;
+  background-color: #E8F1F7;
+  color: #1F2D36;
 }
 
 /* Footer */
@@ -157,9 +157,9 @@ footer .text-light-emphasis {
   color: rgba(248, 244, 239, 0.8) !important;
 }
 footer .btn-outline-light:hover {
-  background-color: #E79A6D;
-  border-color: #E79A6D;
-  color: #2F4858;
+  background-color: #F0B083;
+  border-color: #F0B083;
+  color: #1F2D36;
 }
 
 /* Profile photo flip on hover */
@@ -282,8 +282,12 @@ footer .btn-outline-light:hover {
   height: 0;
   border-style: solid;
   border-width: 28px 28px 0 28px;
-  border-color: #A9C3D8 transparent transparent transparent;
+  border-color: #BFD3E2 transparent transparent transparent;
   left: 50%;
   transform: translateX(-50%) translateY(100%);
   z-index: 2;
 }
+
+
+
+
