@@ -297,3 +297,13 @@ footer .btn-outline-light:hover {
 .object-position-top {
   object-position: top;
 }
+
+.video-expandable {
+  cursor: pointer;
+}
+#videoModal .modal-content {
+  background-color: #1f2d36;
+}
+#videoModalPlayer {
+  background: #000;
+}
