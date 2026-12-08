@@ -307,3 +307,66 @@ footer .btn-outline-light:hover {
 #videoModalPlayer {
   background: #000;
 }
+
+/* Hint para indicar que el video se puede ampliar */
+.video-tap-wrap {
+  position: relative;
+}
+.video-tap-wrap .video-expandable {
+  display: block;
+}
+.video-tap-hint {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(36, 59, 74, 0.82);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  pointer-events: none;
+  z-index: 2;
+  animation: video-tap-pulse 1.8s ease-in-out infinite;
+}
+.video-tap-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #C96532;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+.video-tap-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(201, 101, 50, 0.0);
+  background: linear-gradient(to top, rgba(36, 59, 74, 0.18), rgba(36, 59, 74, 0.0) 55%);
+  pointer-events: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.video-tap-wrap:hover::after {
+  border-color: rgba(201, 101, 50, 0.55);
+  background: linear-gradient(to top, rgba(36, 59, 74, 0.28), rgba(36, 59, 74, 0.0) 55%);
+}
+.video-tap-wrap:hover .video-tap-hint {
+  animation: none;
+  transform: scale(1.03);
+}
+@keyframes video-tap-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18); }
+  50% { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(201, 101, 50, 0.18), 0 8px 18px rgba(0, 0, 0, 0.22); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .video-tap-hint {
+    animation: none;
+  }
+}
