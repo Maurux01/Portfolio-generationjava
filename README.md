@@ -1,106 +1,75 @@
 # Portafolio Personal — Mauro Infante (Maurux01)
 
-Portafolio web personal desarrollado durante mi formación en el **bootcamp Full Stack Java Developer de Generation Colombia (2026)**.
+Portafolio web personal desarrollado durante el **Bootcamp Full Stack Java Developer de Generation Colombia (2026)**.
 
-Aquí documento mi camino de ingeniero industrial a desarrollador full stack: mi historia, mis proyectos y mi progreso continuo como programador.
+Este proyecto reúne mi perfil profesional, mi hoja de vida y una selección de proyectos y prácticas realizadas durante mi proceso de formación, con enfoque en desarrollo web, lógica de programación y fundamentos de backend.
 
--LINK DEL DEPLOY:https://maurux01.github.io/Portfolio-generationjava/
----
+## Despliegue
 
-## Tabla de contenidos
+- **Demo en vivo (GitHub Pages):** [https://maurux01.github.io/Portfolio-generationjava/](https://maurux01.github.io/Portfolio-generationjava/)
+- **Repositorio:** [https://github.com/Maurux01/Portfolio-generationjava](https://github.com/Maurux01/Portfolio-generationjava)
 
-- [Sobre el proyecto](#sobre-el-proyecto)
-- [Secciones](#secciones)
-- [Tecnologías utilizadas](#tecnologías-utilizadas)
-- [Estructura del proyecto](#estructura-del-proyecto)
-- [Cómo verlo](#cómo-verlo)
-- [Estado del proyecto](#estado-del-proyecto)
-- [Contacto](#contacto)
+> El portafolio se encuentra desplegado y disponible para revisión en el enlace anterior.
 
----
+## Contenido del portafolio
 
-## Sobre el proyecto
-
-Este proyecto es mi **página web construida desde cero**, sin frameworks ni plantillas, como parte del proceso de aprendizaje del bootcamp.
-
-Es más que un portafolio: es el registro tangible de lo que aprendí no solo sobre código (HTML, CSS y JavaScript), sino sobre **pensamiento crítico, metodología Scrum, trabajo en equipo y mejora continua**.
-
-> _"Como cualquiera que aprende algo nuevo, inicia desde el desconocimiento en búsqueda del conocimiento que será cimiento de lo que se construirá en el futuro."_
-
----
-
-## Secciones
-
-| Sección | Contenido |
-| --- | --- |
-| **Inicio** | Presentación con nombre y badge de empleabilidad, enlaces a GitHub, LinkedIn y otras redes. |
-| **Acerca de mí** | Quién soy, mi pasión por el desarrollo y mi camino como desarrollador. |
-| **CV** | CV completo incrustado desde Google Docs, con opción de descarga en PDF. |
-| **Portafolio** | Introducción al portafolio y sus secciones de proyectos. |
-| **Primeros pasos** | Primeros repositorios del bootcamp: Taller Rappi Generation, Pokedex JS y Blog Gamer. |
-| **Mis avances** | Proyectos capstone y trabajos grupales: Giftcraft Frontend, Hackaton #1 y Laboratorio NPM. |
-| **Prácticas y laboratorios** | Labs, prácticas de lógica y trabajos académicos/grupales desarrollados durante el bootcamp. |
-| **Contacto** | Redes sociales y datos de contacto: Reddit, X/Twitter, LinkedIn, Bluesky, Mastodon y GitHub. |
-
----
+- **Acerca de mí:** Presentación profesional, perfil técnico y objetivos.
+- **Currículum (CV):** Visualización embebida del CV y opción de descarga en PDF.
+- **Primeros pasos:** Proyectos iniciales del bootcamp (Taller Rappi, Pokedex JS, Blog Gamer).
+- **Mis avances:** Proyectos destacados como Hackathon 1, Hackathon 2, Giftcraft Frontend, Giftcraft-Backend y TaskFlow.
+- **Prácticas y laboratorios:** Ejercicios representativos por tema (Git, lógica en JavaScript, manipulación del DOM, CSS Box Model, Bootstrap y testing con JavaScript).
+- **Contáctame:** Enlaces a redes profesionales y canales de contacto.
 
 ## Tecnologías utilizadas
 
-- **HTML5** — estructura semántica de la página
-- **CSS3** — estilos personalizados, tema pastel, diseño responsive
-- **JavaScript** — interactividad y detalles de proyectos
-- **Google Docs** — incrustación del CV
-
----
+- **HTML5** — Estructura semántica del sitio.
+- **CSS3** — Estilos personalizados, paleta visual y ajustes de interfaz.
+- **Bootstrap 5 (CDN)** — Maquetación responsive, componentes y utilidades.
+- **JavaScript (Vanilla)** — Interacciones de la interfaz.
+- **GitHub Pages** — Despliegue del sitio.
 
 ## Estructura del proyecto
 
-```
+```text
 Portfolio-generationjava/
-├── index.html      # Estructura y contenido de la página
-├── style.css       # Estilos y diseño visual
-├── script.js       # Lógica e interactividad
-├── assets/         # Recursos visuales
-└── README.md       # Este archivo
+├── index.html          # Página principal
+├── CSS/
+│   └── style.css       # Estilos personalizados
+├── JS/
+│   └── script.js       # Scripts de interacción
+├── Assets/             # Imágenes y recursos multimedia
+└── README.md           # Documentación del proyecto
 ```
 
----
+## Ejecución local
 
-## Cómo verlo
+No requiere instalación de dependencias.
 
-No requiere instalación ni dependencias. Solo abre `index.html` en tu navegador:
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Maurux01/Portfolio-generationjava.git
+   ```
+2. Ingresa a la carpeta del proyecto:
+   ```bash
+   cd Portfolio-generationjava
+   ```
+3. Abre `index.html` en tu navegador.
 
-```bash
-# Clona el repositorio
-git clone https://github.com/Maurux01/Portfolio-generationjava.git
-
-# Abre el archivo en el navegador
-cd Portfolio-generationjava
-start index.html   # Windows
-open index.html    # macOS / Linux
-```
-
-También puedes abrirlo directamente desde **Visual Studio Code** con la extensión _Live Server_ (la configuración se encuentra en `.vscode/launch.json`).
-
----
+Opcionalmente, puedes usar la extensión **Live Server** en Visual Studio Code para visualizar cambios en tiempo real.
 
 ## Estado del proyecto
 
-🟢 **Activo** — Portafolio actualizado con proyectos, CV incrustado y enlaces verificados.
+**Activo / En mejora continua.**  
+El portafolio se actualiza periódicamente con nuevos proyectos, ajustes visuales y mejoras de contenido.
 
----
+## Autor
 
-## Contacto
+**Mauro Infante (Maurux01)**  
+Ingeniero Industrial | Jr. Full Stack Java Developer
 
-**Mauro Infante // Maurux01** — Ingeniero Industrial · Jr. Full Stack Java Developer
+- GitHub: [https://github.com/Maurux01](https://github.com/Maurux01)
+- LinkedIn: [https://www.linkedin.com/in/maurofelipe-infante/](https://www.linkedin.com/in/maurofelipe-infante/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Maurux01-181717?logo=github&logoColor=white)](https://github.com/Maurux01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mauro_Felipe_Infante-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maurofelipe-infante/)
-[![X](https://img.shields.io/badge/X-%40maurux01-000000?logo=x&logoColor=white)](https://x.com/maurux01)
-[![Bluesky](https://img.shields.io/badge/Bluesky-maurux01.bsky.social-0A7AFF?logo=bluesky&logoColor=white)](https://bsky.app/profile/maurux01.bsky.social)
-[![Mastodon](https://img.shields.io/badge/Mastodon-%40Maurux__01-6364FF?logo=mastodon&logoColor=white)](https://mastodon.social/@Maurux_01)
-[![Reddit](https://img.shields.io/badge/Reddit-maurux01-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/user/maurux01/)
+## Licencia
 
----
-
-© 2026 Mauro Infante // Maurux01. Todos los derechos reservados.
+© 2026 Mauro Infante (Maurux01). Todos los derechos reservados.
