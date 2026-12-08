@@ -161,7 +161,7 @@
         <div class="col-12 col-md-6 col-lg-3">
           <div class="card h-100 shadow-sm border-0 bg-arena">
             <div class="video-tap-wrap position-relative">
-              <video class="card-img-top object-fit-cover video-expandable" height="180" autoplay muted loop playsinline preload="metadata" data-playback-rate="2" data-video-title="Hackathon 2" title="Toca para ampliar">
+              <video class="card-img-top object-fit-cover video-expandable" height="180" autoplay  loop playsinline preload="metadata" data-playback-rate="1" data-video-title="Hackathon 2" title="Toca para ampliar">
                 <source src="Assets/hackatones/hackaton2/Video_hackation2%20grupo%202.mp4" type="video/mp4">
                 Tu navegador no soporta video HTML5.
               </video>
@@ -360,14 +360,14 @@
   <!-- Modal para ampliar video -->
   <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down">
-      <div class="modal-content bg-dark border-0">
+    <div class="modal-content bg-dark border-0">
         <div class="modal-header border-0 py-2">
           <h5 class="modal-title text-white fs-6" id="videoModalLabel">Video</h5>
           <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
         </div>
         <div class="modal-body p-0">
           <div class="ratio ratio-16x9">
-            <video id="videoModalPlayer" class="w-100 h-100" controls muted loop playsinline data-playback-rate="2"></video>
+            <video id="videoModalPlayer" class="w-100 h-100" controls loop playsinline data-playback-rate="2"></video>
           </div>
         </div>
       </div>

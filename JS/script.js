@@ -68,7 +68,7 @@
         player.load();
 
         player.setAttribute('data-playback-rate', String(rate));
-        player.muted = true;
+        player.muted = false;
         player.loop = true;
         player.src = src;
         player.load();
