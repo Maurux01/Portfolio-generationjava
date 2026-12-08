@@ -35,6 +35,7 @@ section {
 /* Buttons */
 .btn-primary {
   --bs-btn-color: #fff;
+  font-weight: 700;
   --bs-btn-bg: #C96532;
   --bs-btn-border-color: #C96532;
   --bs-btn-hover-color: #fff;
@@ -287,6 +288,7 @@ footer .btn-outline-light:hover {
   transform: translateX(-50%) translateY(100%);
   z-index: 2;
 }
+
 
 
 
