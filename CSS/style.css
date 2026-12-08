@@ -123,6 +123,21 @@ section {
 /* Cards */
 .card {
   border-color: #D8DDE2;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover,
+.card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(36, 59, 74, 0.22) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: box-shadow 0.2s ease;
+  }
+  .card:hover,
+  .card:focus-within {
+    transform: none;
+  }
 }
 .card-title {
   color: #1F2D36;

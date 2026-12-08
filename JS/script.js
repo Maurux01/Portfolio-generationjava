@@ -51,6 +51,32 @@
 
     var modal = new bootstrap.Modal(modalEl);
     var titleEl = document.getElementById('videoModalLabel');
+    var activeSrc = '';
+
+    function timeKey(src) {
+        return 'videoTime:' + src;
+    }
+    function saveVideoTime() {
+        if (!activeSrc) return;
+        try {
+            if (player.currentTime > 0) {
+                localStorage.setItem(timeKey(activeSrc), String(player.currentTime));
+            }
+        } catch (err) {}
+    }
+    function getSavedVideoTime(src) {
+        try {
+            var value = parseFloat(localStorage.getItem(timeKey(src)));
+            return isFinite(value) && value > 0 ? value : 0;
+        } catch (err) {
+            return 0;
+        }
+    }
+
+    player.addEventListener('pause', saveVideoTime);
+    player.addEventListener('timeupdate', function () {
+        if (!player.paused) saveVideoTime();
+    });
 
     document.addEventListener('click', function (e) {
         var video = e.target.closest('.video-expandable');
@@ -63,22 +89,31 @@
         var rate = parseFloat(video.getAttribute('data-playback-rate')) || 1;
         if (titleEl) titleEl.textContent = video.getAttribute('data-video-title') || 'Video';
 
+        saveVideoTime();
         player.pause();
         player.removeAttribute('src');
         player.load();
 
+        activeSrc = src;
         player.setAttribute('data-playback-rate', String(rate));
         player.muted = false;
         player.loop = true;
         player.src = src;
         player.load();
 
-        var applyRate = function () {
+        var applyState = function () {
             player.defaultPlaybackRate = rate;
             player.playbackRate = rate;
+            var savedTime = getSavedVideoTime(src);
+            if (savedTime > 0 && player.duration && savedTime < player.duration - 0.5) {
+                player.currentTime = savedTime;
+            }
         };
-        player.addEventListener('loadedmetadata', applyRate, { once: true });
-        player.addEventListener('play', applyRate);
+        player.addEventListener('loadedmetadata', applyState, { once: true });
+        player.addEventListener('play', function () {
+            player.defaultPlaybackRate = rate;
+            player.playbackRate = rate;
+        });
 
         modal.show();
         var playPromise = player.play();
@@ -86,8 +121,11 @@
     });
 
     modalEl.addEventListener('hidden.bs.modal', function () {
+        saveVideoTime();
         player.pause();
+        player.muted = true;
         player.removeAttribute('src');
         player.load();
+        activeSrc = '';
     });
 })();
