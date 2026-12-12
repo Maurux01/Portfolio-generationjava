@@ -79,7 +79,11 @@
     });
 
     document.addEventListener('click', function (e) {
-        var video = e.target.closest('.video-expandable');
+        var trigger = e.target.closest('.video-tap-hint');
+        if (!trigger) return;
+
+        var wrap = trigger.closest('.video-tap-wrap');
+        var video = wrap ? wrap.querySelector('.video-expandable') : null;
         if (!video) return;
 
         var source = video.querySelector('source');
@@ -89,6 +93,8 @@
         var rate = parseFloat(video.getAttribute('data-playback-rate')) || 1;
         if (titleEl) titleEl.textContent = video.getAttribute('data-video-title') || 'Video';
 
+        // El video de la card es solo una vista previa: nunca se reproduce ahi.
+        video.pause();
         saveVideoTime();
         player.pause();
         player.removeAttribute('src');
@@ -118,6 +124,11 @@
         modal.show();
         var playPromise = player.play();
         if (playPromise && playPromise.catch) playPromise.catch(function () {});
+    });
+
+    // Detiene el video apenas empieza a cerrarse el modal.
+    modalEl.addEventListener('hide.bs.modal', function () {
+        player.pause();
     });
 
     modalEl.addEventListener('hidden.bs.modal', function () {

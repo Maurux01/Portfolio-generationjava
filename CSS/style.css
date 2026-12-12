@@ -314,7 +314,11 @@ footer .btn-outline-light:hover {
 }
 
 .video-expandable {
-  cursor: pointer;
+  /* El banner es mas panoramico que la card: contain evita que se recorte.
+     El fondo negro se funde con los bordes del poster. */
+  object-fit: contain;
+  object-position: center;
+  background-color: #000;
 }
 #videoModal .modal-content {
   background-color: #1f2d36;
@@ -323,17 +327,28 @@ footer .btn-outline-light:hover {
   background: #000;
 }
 
-/* Hint para indicar que el video se puede ampliar */
+/* Boton superpuesto para indicar que el video se puede ampliar */
 .video-tap-wrap {
   position: relative;
 }
 .video-tap-wrap .video-expandable {
   display: block;
+  width: 100%;
 }
 .video-tap-hint {
   position: absolute;
-  left: 0.75rem;
-  bottom: 0.75rem;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0.75rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
+}
+.video-tap-pill {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -345,8 +360,14 @@ footer .btn-outline-light:hover {
   font-weight: 700;
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
   pointer-events: none;
-  z-index: 2;
   animation: video-tap-pulse 1.8s ease-in-out infinite;
+}
+.video-tap-hint:focus-visible {
+  outline: none;
+}
+.video-tap-hint:focus-visible .video-tap-pill {
+  outline: 3px solid rgba(201, 101, 50, 0.7);
+  outline-offset: 2px;
 }
 .video-tap-icon {
   width: 30px;
@@ -372,7 +393,7 @@ footer .btn-outline-light:hover {
   border-color: rgba(201, 101, 50, 0.55);
   background: linear-gradient(to top, rgba(36, 59, 74, 0.28), rgba(36, 59, 74, 0.0) 55%);
 }
-.video-tap-wrap:hover .video-tap-hint {
+.video-tap-wrap:hover .video-tap-pill {
   animation: none;
   transform: scale(1.03);
 }
@@ -381,7 +402,7 @@ footer .btn-outline-light:hover {
   50% { transform: scale(1.04); box-shadow: 0 0 0 6px rgba(201, 101, 50, 0.18), 0 8px 18px rgba(0, 0, 0, 0.22); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .video-tap-hint {
+  .video-tap-pill {
     animation: none;
   }
 }
