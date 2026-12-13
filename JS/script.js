@@ -43,6 +43,21 @@
     });
 })();
 
+// La vista previa de la tarjeta nunca se reproduce: solo el modal lo hace
+// cuando se pulsa "Toca para ampliar".
+(function () {
+    var previews = document.querySelectorAll('.video-tap-wrap .video-expandable');
+    previews.forEach(function (video) {
+        video.autoplay = false;
+        video.controls = false;
+        video.pause();
+        video.addEventListener('play', function () {
+            // Si algo intenta reproducir la tarjeta, se detiene al instante.
+            video.pause();
+        });
+    });
+})();
+
 // Ampliar video en modal al tocar/click
 (function () {
     var modalEl = document.getElementById('videoModal');
@@ -107,6 +122,12 @@
         player.src = src;
         player.load();
 
+        var startPlayback = function () {
+            // Solo se ejecuta tras pulsar el boton "Toca para ampliar".
+            var playPromise = player.play();
+            if (playPromise && playPromise.catch) playPromise.catch(function () {});
+        };
+
         var applyState = function () {
             player.defaultPlaybackRate = rate;
             player.playbackRate = rate;
@@ -114,6 +135,8 @@
             if (savedTime > 0 && player.duration && savedTime < player.duration - 0.5) {
                 player.currentTime = savedTime;
             }
+            // Reintenta por si el navegador rechaza el play() inmediato.
+            startPlayback();
         };
         player.addEventListener('loadedmetadata', applyState, { once: true });
         player.addEventListener('play', function () {
@@ -122,8 +145,7 @@
         });
 
         modal.show();
-        var playPromise = player.play();
-        if (playPromise && playPromise.catch) playPromise.catch(function () {});
+        startPlayback();
     });
 
     // Detiene el video apenas empieza a cerrarse el modal.
