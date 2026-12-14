@@ -211,6 +211,9 @@ footer .btn-outline-light:hover {
   inset: 0;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
+  background-color: #fff;
+  border-radius: 50%;
+  overflow: hidden;
 }
 .profile-flip-back {
   transform: rotateY(180deg);
